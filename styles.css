@@ -1,1 +1,159 @@
-/* your code here */
+
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Page styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Main product card */
+.product {
+    display: flex;
+    width: 600px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Left section */
+.product__photo {
+    width: 50%;
+}
+
+.photo-container {
+    padding: 20px;
+}
+
+.photo-main {
+    background-color: #a8e82b;
+    height: 220px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.photo-main .controls {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    right: 10px;
+    display: flex;
+    justify-content: space-between;
+    color: white;
+}
+
+.photo-main img {
+    width: 100%;
+    height: 190px;
+    object-fit: contain;
+}
+
+.photo-album {
+    background-color: white;
+    padding: 10px 0;
+}
+
+.photo-album ul {
+    display: flex;
+    justify-content: space-between;
+    list-style: none;
+}
+
+.photo-album li {
+    border: 1px solid #ddd;
+    padding: 5px;
+}
+
+.photo-album img {
+    width: 45px;
+    height: 45px;
+    object-fit: contain;
+}
+
+/* Right section */
+.product__info {
+    width: 50%;
+    padding: 25px 15px;
+}
+
+.title h1 {
+    font-size: 22px;
+    margin-bottom: 8px;
+}
+
+.title span {
+    font-size: 11px;
+    color: gray;
+}
+
+/* Price */
+.price {
+    color: #d9534f;
+    font-size: 14px;
+    margin: 25px 0;
+}
+
+.price span {
+    font-size: 30px;
+}
+
+/* Apple varieties */
+.variant {
+    margin-bottom: 25px;
+}
+
+.variant h3 {
+    font-size: 11px;
+    margin-bottom: 12px;
+}
+
+.variant ul {
+    display: flex;
+    gap: 10px;
+    list-style: none;
+}
+
+.variant li {
+    border: 1px solid #ddd;
+    padding: 3px;
+}
+
+.variant img {
+    width: 30px;
+    height: 30px;
+    object-fit: contain;
+}
+
+/* Benefits */
+.description h3 {
+    font-size: 12px;
+    margin-bottom: 10px;
+}
+
+.description ul {
+    padding-left: 15px;
+    font-size: 10px;
+    line-height: 1.7;
+}
+
+/* Add to cart button */
+.buy--btn {
+    margin-top: 20px;
+    padding: 12px 25px;
+    background-color: #f44355;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
